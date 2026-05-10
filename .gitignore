@@ -1,0 +1,13 @@
+venv/
+build/
+dist/
+detect/
+pdf_uploads/
+poppler/
+__pycache__/
+
+*.pt
+*.dll
+*.lib
+*.pyd
+*.exe

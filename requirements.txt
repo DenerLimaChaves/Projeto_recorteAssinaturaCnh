@@ -1,0 +1,17 @@
+pdf2image
+Pillow
+ultralytics
+opencv-python
+PyMuPDF
+
+# Dependência externa necessária:
+# Poppler
+#
+# Windows:
+# Baixar os binários do Poppler e adicionar a pasta /bin no PATH.
+#
+# Linux (Debian/Ubuntu):
+# sudo apt install poppler-utils
+#
+# macOS:
+# brew install poppler
