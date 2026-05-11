@@ -14,7 +14,7 @@ def selecionar_pdf():
         global pdf_selecionado  # Tornar o PDF selecionado global para usar em outras funções
         pdf_selecionado = file_path
 
-# Função para enviar o PDF para a pasta da aplicação
+# Função para enviar o PDF para a pasta da aplicacao
 def enviar_pdf():
     if pdf_selecionado:
         # Definir o diretório de destino (pasta dentro da aplicação)
