@@ -3,6 +3,7 @@ from services.inferencia_images import inferencia
 from services.inserir_assinatura_doc import InserirAssinnatura
 
 
+#teste brach secundaria
 
 # Executa o código do arquivo  
 with open("interface.py") as f:
