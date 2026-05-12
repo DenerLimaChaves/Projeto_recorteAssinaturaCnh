@@ -4,6 +4,7 @@ from services.inserir_assinatura_doc import InserirAssinnatura
 
 
 #teste brach secundaria
+#teste integração com a branch master 
 
 # Executa o código do arquivo  
 with open("interface.py") as f:
